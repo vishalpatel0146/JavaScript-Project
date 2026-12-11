@@ -1,0 +1,6 @@
+/* Food ordering component styles will be added in the food module phase. */
+.food-copy .btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #172033;
+}

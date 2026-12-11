@@ -1,0 +1,241 @@
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding: 15px 0 8px;
+  }
+  .navbar-nav {
+    gap: 4px;
+  }
+  .nav-link.active:after {
+    display: none;
+  }
+  .hero-section {
+    padding-top: 65px;
+  }
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+  .hero-copy {
+    text-align: center;
+  }
+  .eyebrow {
+    justify-content: center;
+  }
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-trust {
+    justify-content: center;
+  }
+  .search-card {
+    justify-self: center;
+    max-width: 650px;
+  }
+  .hero-bottom {
+    margin-top: 45px;
+  }
+  .live-inner {
+    gap: 5%;
+  }
+  .footer-main {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+  .footer-note {
+    grid-column: 1/-1;
+  }
+  .food-section {
+    gap: 5%;
+  }
+}
+@media (max-width: 767.98px) {
+  .announcement-bar {
+    font-size: 8px;
+    height: 28px;
+  }
+  .site-nav {
+    min-height: 65px;
+  }
+  .brand {
+    font-size: 18px;
+  }
+  .brand-mark {
+    width: 31px;
+    height: 31px;
+  }
+  .hero-section {
+    padding: 54px 0 25px;
+    min-height: auto;
+  }
+  .hero-copy h1 {
+    font-size: 48px;
+    letter-spacing: -2.5px;
+  }
+  .hero-description {
+    font-size: 12px;
+    max-width: 330px;
+  }
+  .hero-trust {
+    margin-top: 22px;
+  }
+  .search-card {
+    padding: 22px 18px 16px;
+    border-radius: 16px;
+  }
+  .search-card h2 {
+    font-size: 18px;
+  }
+  .hero-bottom {
+    margin-top: 34px;
+  }
+  .quick-stats {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 22px 12px;
+  }
+  .stat-item {
+    justify-content: flex-start;
+  }
+  .section-block {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+  .section-heading {
+    display: block;
+  }
+  .section-heading p {
+    margin-top: 12px;
+  }
+  .section-heading h2,
+  .live-copy h2,
+  .food-copy h2 {
+    font-size: 31px;
+  }
+  .service-card {
+    min-height: 185px;
+    padding: 20px;
+  }
+  .service-card-top {
+    margin-bottom: 17px;
+  }
+  .live-preview {
+    padding: 58px 0;
+  }
+  .live-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .journey-card {
+    padding: 19px;
+  }
+  .food-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .food-visual {
+    height: 245px;
+    order: 2;
+  }
+  .food-copy {
+    order: 1;
+  }
+  .language-banner {
+    padding: 21px;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 65px;
+  }
+  .language-banner h2 {
+    font-size: 18px;
+  }
+  .language-banner p {
+    line-height: 1.6;
+  }
+  .language-cta {
+    margin-left: 65px;
+  }
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+  .footer-brand {
+    grid-column: 1/-1;
+  }
+  .footer-note {
+    grid-column: 1/-1;
+  }
+  .footer-bottom {
+    gap: 8px;
+    flex-direction: column;
+  }
+  .mobile-bottom-nav {
+    display: flex;
+    position: fixed;
+    z-index: 1030;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 62px;
+    padding: 6px 12px calc(6px + env(safe-area-inset-bottom));
+    background: var(--nav);
+    backdrop-filter: blur(18px);
+    border-top: 1px solid var(--line);
+    justify-content: space-around;
+  }
+  .bottom-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-width: 58px;
+    color: var(--muted);
+  }
+  .bottom-nav-item span {
+    font-size: 19px;
+    line-height: 1;
+  }
+  .bottom-nav-item small {
+    font-size: 8px;
+  }
+  .bottom-nav-item.active {
+    color: var(--accent);
+  }
+  body {
+    padding-bottom: 62px;
+  }
+}
+@media (max-width: 420px) {
+  .hero-copy h1 {
+    font-size: 42px;
+  }
+  .route-fields {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .swap-btn {
+    left: auto;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .search-bottom {
+    grid-template-columns: 1fr;
+  }
+  .search-submit {
+    height: 43px;
+  }
+  .search-card-heading {
+    margin-bottom: 18px;
+  }
+  .food-visual {
+    height: 220px;
+  }
+  .footer-main {
+    gap: 24px;
+  }
+  .language-symbol {
+    width: 43px;
+    height: 43px;
+  }
+}

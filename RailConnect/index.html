@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description"
+    content="RailConnect helps you explore train journeys, check running status and discover food options.">
+  <title>RailConnect — Your journey, simplified</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/train.css">
+  <link rel="stylesheet" href="assets/css/food.css">
+  <link rel="stylesheet" href="assets/css/station-autocomplete.css">
+</head>
+
+<body>
+  <div class="announcement-bar">
+    <span class="announcement-dot"></span>
+    Your journey, all in one place <span class="announcement-divider">·</span> Built for smarter train travel
+  </div>
+
+  <nav class="navbar navbar-expand-lg site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html" aria-label="RailConnect home">
+        <span class="brand-mark">R<span>↗</span></span>
+        <span>Rail<span class="brand-accent">Connect</span></span>
+      </a>
+      <div class="nav-actions ms-auto order-lg-3">
+        <select id="languageSelect" class="language-select" aria-label="Choose language">
+          <option value="en">EN</option>
+          <option value="hi">हिंदी</option>
+          <option value="gu">ગુજ</option>
+        </select>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch theme"
+          title="Switch theme">☼</button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-lines">☰</span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home" data-i18n="navHome">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services" data-i18n="navExplore">Explore</a></li>
+          <li class="nav-item"><a class="nav-link" href="#live" data-i18n="navLive">Live status</a></li>
+          <li class="nav-item"><a class="nav-link" href="#food" data-i18n="navFood">Food</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">A BETTER WAY TO
+              TRAVEL</span></div>
+          <h1 data-i18n="heroTitle">Every journey<br>starts <span>smarter.</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">Find trains, follow your journey and make every stop
+            count — all from one simple place.</p>
+          <div class="hero-trust">
+            <div class="trust-avatars"><span>R</span><span>旅</span><span>✓</span></div>
+            <span data-i18n="heroTrust">Made for easier railway journeys</span>
+          </div>
+        </div>
+
+        <div class="search-card">
+          <div class="search-card-heading">
+            <div><span class="section-kicker" data-i18n="searchKicker">PLAN YOUR JOURNEY</span>
+              <h2 data-i18n="searchTitle">Where are you headed?</h2>
+            </div>
+            <span class="train-emoji" aria-hidden="true">🚆</span>
+          </div>
+          <form id="trainSearchForm">
+            <div class="route-fields">
+              <label class="route-field">
+                <span class="field-label" data-i18n="fromLabel">FROM</span>
+                <span class="field-input-wrap"><span class="field-symbol from-symbol"></span><input id="fromStation"
+                    type="text" placeholder="e.g. Surat" data-i18n-placeholder="fromPlaceholder" autocomplete="off"
+                    required><input id="fromStationCode" type="hidden">
+                  <div class="station-suggestions" id="fromSuggestions" role="listbox"></div>
+                </span>
+              </label>
+              <button class="swap-btn" id="swapStations" type="button" aria-label="Swap stations"
+                title="Swap stations">⇅</button>
+              <label class="route-field">
+                <span class="field-label" data-i18n="toLabel">TO</span>
+                <span class="field-input-wrap"><span class="field-symbol to-symbol"></span><input id="toStation"
+                    type="text" placeholder="e.g. Mumbai Central" data-i18n-placeholder="toPlaceholder"
+                    autocomplete="off" required><input id="toStationCode" type="hidden">
+                  <div class="station-suggestions" id="toSuggestions" role="listbox"></div>
+                </span>
+              </label>
+            </div>
+            <div class="search-bottom">
+              <label class="date-field"><span class="field-label" data-i18n="dateLabel">JOURNEY DATE</span><input
+                  id="journeyDate" type="date" required></label>
+              <button class="btn btn-primary search-submit" type="submit"><span data-i18n="searchButton">Search
+                  trains</span><span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+          <p class="search-note"><span>ⓘ</span> <span data-i18n="searchNote">Live station suggestions and train search
+              use the RapidAPI key configured in the browser API file.</span></p>
+          <div id="searchMessage" class="search-message" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>01 / 04</span><span class="hero-bottom-line"></span><span data-i18n="heroBottom">YOUR TRAVEL
+          COMPANION</span>
+      </div>
+    </section>
+
+    <section class="quick-stats container" aria-label="RailConnect highlights">
+      <div class="stat-item"><span class="stat-icon">⌖</span>
+        <div><strong>One place</strong><small>For your journey essentials</small></div>
+      </div>
+      <div class="stat-item"><span class="stat-icon">◷</span>
+        <div><strong>Stay informed</strong><small>Journey updates in one view</small></div>
+      </div>
+      <div class="stat-item"><span class="stat-icon">⌁</span>
+        <div><strong>Travel better</strong><small>Helpful tools for every stop</small></div>
+      </div>
+    </section>
+
+    <section class="section-block container" id="services">
+      <div class="section-heading">
+        <div><span class="section-kicker">EXPLORE RAILCONNECT</span>
+          <h2>Everything for the <span>journey.</span></h2>
+        </div>
+        <p>Useful travel tools, thoughtfully brought together.</p>
+      </div>
+      <div class="row g-3 service-grid">
+        <div class="col-12 col-md-6 col-lg-4"><a class="service-card service-featured" href="#home">
+            <div class="service-card-top"><span class="service-icon">⌕</span><span class="card-arrow">↗</span></div>
+            <h3>Find your train</h3>
+            <p>Search routes and discover train options for your next trip.</p><span class="service-link">Explore trains
+              <b>→</b></span>
+          </a></div>
+        <div class="col-12 col-md-6 col-lg-4"><a class="service-card" href="pages/live-status.html">
+            <div class="service-card-top"><span class="service-icon">◉</span><span class="card-arrow">↗</span></div>
+            <h3>Live train status</h3>
+            <p>Keep track of running updates, stops and expected timings.</p><span class="service-link">Check status
+              <b>→</b></span>
+          </a></div>
+        <div class="col-12 col-md-6 col-lg-4"><a class="service-card" href="pages/food.html">
+            <div class="service-card-top"><span class="service-icon">♨</span><span class="card-arrow">↗</span></div>
+            <h3>Food on the go</h3>
+            <p>Explore food options to make your journey more comfortable.</p><span class="service-link">Explore food
+              <b>→</b></span>
+          </a></div>
+        <div class="col-12 col-md-6 col-lg-4"><a class="service-card" href="#stations">
+            <div class="service-card-top"><span class="service-icon">▦</span><span class="card-arrow">↗</span></div>
+            <h3>Station information</h3>
+            <p>Find useful station details and facilities before you arrive.</p><span class="service-link">Find stations
+              <b>→</b></span>
+          </a></div>
+        <div class="col-12 col-md-6 col-lg-4"><a class="service-card" href="#live">
+            <div class="service-card-top"><span class="service-icon">⌁</span><span class="card-arrow">↗</span></div>
+            <h3>Journey updates</h3>
+            <p>Keep important travel information easy to access.</p><span class="service-link">View updates
+              <b>→</b></span>
+          </a></div>
+        <div class="col-12 col-md-6 col-lg-4"><a class="service-card" href="pages/tools.html">
+            <div class="service-card-top"><span class="service-icon">▤</span><span class="card-arrow">↗</span></div>
+            <h3>PNR, fare & coach tools</h3>
+            <p>Check PNR, estimate fares and view coach order.</p><span class="service-link">Open tools <b>→</b></span>
+          </a></div>
+        <div class="col-12 col-md-6 col-lg-4"><a class="service-card" href="#languages">
+            <div class="service-card-top"><span class="service-icon">文</span><span class="card-arrow">↗</span></div>
+            <h3>Your language</h3>
+            <p>Choose a language that makes information easier to understand.</p><span class="service-link">Change
+              language <b>→</b></span>
+          </a></div>
+      </div>
+    </section>
+
+    <section class="live-preview" id="live">
+      <div class="container live-inner">
+        <div class="live-copy"><span class="section-kicker">JOURNEY AT A GLANCE</span>
+          <h2>Know where your<br><span>journey stands.</span></h2>
+          <p>Running status, upcoming stops and helpful journey details — designed to be clear at a glance.</p><a
+            href="#home" class="text-link">Search a train <span>↗</span></a>
+        </div>
+        <div class="journey-card">
+          <div class="journey-card-head">
+            <div><span class="live-label"><i></i> SAMPLE PREVIEW</span>
+              <h3>Journey progress</h3>
+            </div><span class="journey-route-tag">DEMO</span>
+          </div>
+          <div class="journey-route">
+            <div class="route-stop completed"><span class="stop-dot"></span>
+              <div><strong>Surat</strong><small>Journey started</small></div><time>08:20</time>
+            </div>
+            <div class="route-track"><span></span></div>
+            <div class="route-stop current"><span class="stop-dot"></span>
+              <div><strong>Valsad</strong><small>Current sample stop</small></div><time>09:32</time>
+            </div>
+            <div class="route-track"></div>
+            <div class="route-stop upcoming"><span class="stop-dot"></span>
+              <div><strong>Mumbai Central</strong><small>Destination</small></div><time>11:45</time>
+            </div>
+          </div>
+          <div class="journey-card-foot"><span>Illustrative data only</span><span>Sample journey preview</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="food-section section-block container" id="food">
+      <div class="food-visual">
+        <div class="food-orbit orbit-one"></div>
+        <div class="food-orbit orbit-two"></div>
+        <div class="food-plate">🍱</div><span class="food-float float-one">🥪</span><span
+          class="food-float float-two">☕</span><span class="food-float float-three">🍛</span>
+      </div>
+      <div class="food-copy"><span class="section-kicker">A LITTLE COMFORT ON THE WAY</span>
+        <h2>Good food.<br><span>Better journeys.</span></h2>
+        <p>Browse the menu, add meals to your cart, change quantities and try demo checkout with a sample order tracker.
+        </p><a href="pages/food.html" class="btn btn-outline-light rounded-pill px-4">Explore food menu
+          <span>↗</span></a><small>Ordering and delivery require participating authorised vendors.</small>
+      </div>
+    </section>
+
+    <section class="language-banner container" id="languages">
+      <div class="language-symbol">文</div>
+      <div><span class="section-kicker">TRAVEL IN YOUR LANGUAGE</span>
+        <h2>Information should feel <span>familiar.</span></h2>
+        <p>Choose English, Hindi or Gujarati from the top menu. More languages can be added as the project grows.</p>
+      </div><a href="#home" class="language-cta">Choose language <span>↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="stations">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="navbar-brand brand" href="#home"><span
+            class="brand-mark">R<span>↗</span></span><span>Rail<span class="brand-accent">Connect</span></span></a>
+        <p>Your railway travel companion. Clear information for a smoother journey.</p>
+      </div>
+      <div class="footer-column"><strong>Explore</strong><a href="#services">Our services</a><a
+          href="pages/train-search.html">Train search</a><a href="pages/live-status.html">Live status</a><a
+          href="pages/food.html">Food demo</a><a href="pages/orders.html">Demo orders</a><a href="pages/tools.html">PNR,
+          fare & coach tools</a></div>
+      <div class="footer-column"><strong>RailConnect</strong><a href="#home">About the project</a><a
+          href="#languages">Languages</a><a href="#home">Contact</a></div>
+      <div class="footer-note"><span class="footer-status-dot"></span> Project preview <p>RailConnect is an independent
+          project and is not affiliated with Indian Railways or IRCTC.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> RailConnect. All rights
+        reserved.</span><span>Designed for journeys across India.</span></div>
+  </footer>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a class="bottom-nav-item active" href="#home"><span>⌂</span><small>Home</small></a>
+    <a class="bottom-nav-item" href="#services"><span>⌕</span><small>Explore</small></a>
+    <a class="bottom-nav-item" href="#live"><span>◉</span><small>Live</small></a>
+    <a class="bottom-nav-item" href="#food"><span>♨</span><small>Food</small></a>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/rail-api-client.js"></script>
+  <script src="assets/js/station-autocomplete.js"></script>
+  <script src="assets/js/language.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/train.js"></script>
+  <script src="assets/js/food.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>

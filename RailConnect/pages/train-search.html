@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Train Search Results — RailConnect</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/train-search.css">
+</head>
+
+<body class="results-page">
+  <div class="announcement-bar"><span class="announcement-dot"></span> RailConnect <span
+      class="announcement-divider">·</span> Your journey, simplified</div>
+  <nav class="navbar site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand" href="../index.html"><span class="brand-mark">R<span>↗</span></span><span>Rail<span
+            class="brand-accent">Connect</span></span></a>
+      <div class="nav-actions ms-auto"><a class="back-home-link" href="tools.html">Railway tools</a><a
+          class="back-home-link" href="../index.html">← Home</a><button id="themeToggle" class="icon-btn" type="button"
+          aria-label="Switch theme">☼</button></div>
+    </div>
+  </nav>
+
+  <main class="container results-container">
+    <a class="back-link" href="../index.html">← Back to search</a>
+    <section class="results-heading">
+      <span class="section-kicker">YOUR JOURNEY</span>
+      <h1><span id="fromTitle">Surat</span> <span class="journey-arrow">→</span> <span id="toTitle">Mumbai</span></h1>
+      <div class="journey-meta"><span>▣ <span id="journeyDate">Journey date</span></span><span>⌁ Station-specific
+          search</span></div>
+    </section>
+    <div class="demo-notice"><strong>ⓘ Live API results only</strong><span>Only train results returned by RapidAPI are
+        displayed. If the API request fails, no sample trains are substituted.</span></div>
+
+    <section class="results-toolbar">
+      <div>
+        <h2>Available trains</h2>
+        <p id="resultCount">Waiting for API results</p>
+      </div>
+      <div class="toolbar-controls">
+        <label class="control-label" for="sortTrains">Sort by</label>
+        <select id="sortTrains" class="form-select">
+          <option value="departure">Departure</option>
+          <option value="arrival">Arrival</option>
+          <option value="duration">Duration</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="filter-panel" aria-label="Train filters">
+      <div class="filter-title"><strong>Filters</strong><button id="resetFilters" type="button">Reset</button></div>
+      <div class="filter-options">
+        <label class="filter-check"><input type="checkbox" value="morning" name="timeFilter"> Morning
+          <small>06:00–12:00</small></label>
+        <label class="filter-check"><input type="checkbox" value="afternoon" name="timeFilter"> Afternoon
+          <small>12:00–18:00</small></label>
+        <label class="filter-check"><input type="checkbox" value="night" name="timeFilter"> Night
+          <small>18:00–06:00</small></label>
+      </div>
+    </section>
+
+    <section id="trainResults" class="train-results" aria-live="polite"></section>
+    <div id="emptyState" class="empty-state" hidden><span>🚆</span>
+      <h3>No trains match these filters</h3>
+      <p>Try changing or resetting your departure-time filter, or choose another journey date.</p>
+    </div>
+    <p class="results-disclaimer">RailConnect is an independent learning project and is not affiliated with Indian
+      Railways or IRCTC. Real train data will require an authorised, working data provider.</p>
+  </main>
+  <footer class="site-footer results-footer">
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> RailConnect</span><a
+        href="food.html">Food menu</a> · <a href="../index.html">Back to homepage ↑</a></div>
+  </footer>
+
+  <script src="../assets/js/rail-api-client.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/train-search.js"></script>
+</body>
+
+</html>

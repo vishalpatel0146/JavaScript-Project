@@ -1,0 +1,56 @@
+.route-field {
+  position: relative;
+}
+.station-suggestions {
+  display: none;
+  position: absolute;
+  z-index: 30;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 8px;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 16px 40px #0003;
+  max-height: 260px;
+  overflow: auto;
+}
+.station-suggestions.show {
+  display: block;
+}
+.station-option {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text);
+}
+.station-option:hover,
+.station-option:focus {
+  background: var(--surface-2);
+}
+.station-option small,
+.station-empty {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.station-empty {
+  padding: 12px;
+}
+.station-search-wrap {
+  position: relative;
+  max-width: 680px;
+}
+.station-search-wrap > .form-control {
+  min-height: 50px;
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--text);
+}

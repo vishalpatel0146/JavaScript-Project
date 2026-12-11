@@ -1,0 +1,10 @@
+/* Train search and journey components. Extend this file when real train-result cards are added. */
+.search-message {
+  line-height: 1.5;
+}
+.search-message.error {
+  color: #c44949;
+}
+.search-message.success {
+  color: #16845e;
+}

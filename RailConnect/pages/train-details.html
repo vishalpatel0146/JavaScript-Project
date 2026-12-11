@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Train Schedule — RailConnect</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/live-status.css">
+</head>
+
+<body>
+    <nav class="navbar site-nav">
+        <div class="container"><a class="navbar-brand brand" href="../index.html"><span
+                    class="brand-mark">R<span>↗</span></span><span>Rail<span
+                        class="brand-accent">Connect</span></span></a><a class="back-home-link"
+                href="tools.html">Railway tools</a><a class="back-home-link" href="../index.html">← Home</a></div>
+    </nav>
+    <main class="container live-page"><span class="section-kicker">TRAIN TIMETABLE</span>
+        <h1>Train <span>schedule.</span></h1>
+        <p class="intro">Enter a train number to request its published timetable from RapidAPI.</p>
+        <form id="scheduleForm" class="live-form"><input id="scheduleTrainNumber" class="form-control"
+                inputmode="numeric" minlength="4" maxlength="6" placeholder="Train number e.g. 12951" required><button
+                class="btn btn-primary" type="submit">Get schedule</button></form>
+        <div class="demo-notice"><strong>Scheduled data, not live movement</strong><span>Timetable details are not
+                real-time location updates. Use Live Train Status for running information.</span></div>
+        <p id="scheduleMessage" class="live-message" aria-live="polite"></p>
+        <section id="scheduleResult" hidden></section>
+    </main>
+    <script src="../assets/js/rail-api-client.js"></script>
+    <script src="../assets/js/train-details.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo Orders — RailConnect</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/food-page.css">
+</head>
+
+<body>
+  <nav class="navbar site-nav">
+    <div class="container"><a class="navbar-brand brand" href="../index.html"><span
+          class="brand-mark">R<span>↗</span></span><span>Rail<span class="brand-accent">Connect</span></span></a><a
+        class="back-home-link" href="food.html">← Food menu</a></div>
+  </nav>
+  <main class="container food-page">
+    <div class="food-page-head"><span class="section-kicker">ORDER HISTORY</span>
+      <h1>Your demo <span>orders.</span></h1>
+      <p>Orders created here are stored only in this browser for demonstration.</p>
+      <div class="demo-notice"><strong>Demo tracking only</strong><span>No restaurant receives these orders. Status
+          steps below are illustrative and do not represent a real delivery.</span></div>
+    </div>
+    <section id="demoOrders" class="demo-orders" aria-live="polite"></section>
+  </main>
+  <script src="../assets/js/orders.js"></script>
+</body>
+
+</html>
