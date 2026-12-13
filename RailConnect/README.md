@@ -1,59 +1,143 @@
-# RailConnect — Frontend-only College Project
 
-A responsive Indian railway passenger-assistant demo made with **HTML, CSS, Bootstrap 5 and regular browser JavaScript**. It does not require Node.js, npm, Express, React or a backend. Open `index.html` with the VS Code **Live Server** extension.
+# 🚆 RailConnect
+### Your Journey, Made Smarter.
 
-## Features
+RailConnect is a responsive railway travel assistance web application designed to make train journeys easier and more convenient.
 
-- Train search between stations with station autocomplete, date filter and result sorting.
-- Live train running status, current/next station, delay, progress and station-wise updates.
-- Train information and full schedule/route.
-- Station autocomplete, station details, live station board and nearby stations.
-- Coach position and train autocomplete.
-- PNR status enquiry and fare enquiry by source/destination, train, class and quota.
-- Food section: sample restaurant/menu cards, add to cart, increase/decrease/remove items, total bill, demo checkout and local demo order history/tracking.
-- Responsive design, theme and language controls.
+It brings railway information, train search, station details and food ordering features together in one platform.
 
-## Run the project (no Node.js)
+---
 
-1. Extract the ZIP.
-2. Open the `RailConnect` folder in VS Code.
-3. Open `assets/js/rail-api-client.js`.
-4. Replace `PASTE_YOUR_RAPIDAPI_KEY_HERE` with your own RapidAPI key. Do not put the key in a screenshot or public repository.
-5. Install/use the VS Code **Live Server** extension and click **Go Live** while `index.html` is open.
-6. Use the website from the Live Server browser address. Avoid opening the file directly with `file://`.
+## ✨ Features
 
-## RapidAPI key warning
+### 🚉 Railway Services
 
-This version makes RapidAPI requests directly from browser JavaScript because the project must run without a backend. That means the key is visible in browser developer tools and in the project source. This is acceptable only as a short-lived classroom demonstration key; do not use a key with valuable quota or share this project publicly with the key included. Revoke/rotate the key after the demonstration.
+- **Train Search:** Search trains between source and destination stations.
+- **Station Autocomplete:** Get station suggestions while entering station names.
+- **Live Train Status:** Check train running status and station-wise updates.
+- **Train Details:** View train information and complete route schedule.
+- **Station Information:** Explore station details and available trains.
+- **Nearby Stations:** Find nearby railway stations.
+- **Coach Position:** Check train coach position information.
+- **PNR Status:** Check passenger PNR status.
+- **Fare Enquiry:** Get fare information using journey details.
+- **Train Autocomplete:** Search trains using train suggestions.
 
-Direct browser requests also depend on the RapidAPI gateway allowing browser CORS requests. If the browser console reports a CORS error, the provider does not permit this frontend-only setup; a backend proxy would be required for that API. The code cannot bypass CORS.
+### 🍔 Food Ordering System
 
-## Railway API functions (13 Playground endpoints)
+- Browse sample restaurants.
+- Explore available food items.
+- Add food items to the cart.
+- Increase or decrease item quantity.
+- Remove products from the cart.
+- Calculate the total bill automatically.
+- Complete a demo checkout.
+- View local order history.
+- View a demo order tracking timeline.
 
-The browser client calls these endpoints from the selected RapidAPI listing:
+### 🎨 User Interface
 
-- `/autocomplete/station/{query}` and `/autocomplete/train/{query}`
-- `/between/{from}/{to}`
-- `/live-train/{trainNo}/status` and `/live-train/{trainNo}/stations` (Running-Status Options)
-- `/train/{trainNo}` and `/schedule/{trainNo}`
-- `/coach-position/{trainNo}`
-- `/station/{code}`, `/station/{code}/trains`, `/station/{code}/nearby`
-- `/fare`
-- `/getPNRStatus/{pnr}`
+- Responsive website design.
+- Dark and Light theme support.
+- English, Hindi and Gujarati translation support.
+- Interactive navigation and user-friendly layouts.
+- Separate pages for different railway services.
 
-Provider response formats, plan limits, data freshness and endpoint availability may change. Real train information appears only when the API request succeeds. Train search and station autocomplete do not substitute sample railway data when an API request fails; they show an error or empty state instead.
+---
 
-## Food feature
+## 🛠️ Technologies Used
 
-Food ordering is a functional **demo**: sample restaurants/menu, cart quantity changes, total bill, demo checkout and local order history. It does not send an order to a restaurant and does not process real payment or delivery.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layouts |
+| Bootstrap 5 | Responsive components and grid |
+| JavaScript | Functionality and interactivity |
+| LocalStorage | Saving preferences, cart and demo orders |
+| Fetch API | Sending API requests |
+| RapidAPI | Railway information services |
 
-## Pages
+---
 
-- `index.html` — home and train search form
-- `pages/train-search.html` — trains between stations
-- `pages/live-status.html` — live train status
-- `pages/train-details.html` — train information and schedule
-- `pages/stations.html` — station details, live board and nearby stations
-- `pages/tools.html` — PNR, fare, coach and autocomplete
-- `pages/food.html` — food menu and cart demo
-- `pages/orders.html` — local demo order history
+## 📂 Project Structure
+
+```text
+RailConnect/
+│
+├── index.html
+│
+├── pages/
+│   ├── train-search.html
+│   ├── live-status.html
+│   ├── train-details.html
+│   ├── stations.html
+│   ├── tools.html
+│   ├── food.html
+│   └── orders.html
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── responsive.css
+│   │   ├── train.css
+│   │   ├── train-search.css
+│   │   ├── live-status.css
+│   │   ├── station-autocomplete.css
+│   │   ├── food.css
+│   │   └── food-page.css
+│   │
+│   └── js/
+│       ├── app.js
+│       ├── storage.js
+│       ├── language.js
+│       ├── rail-api-client.js
+│       ├── station-autocomplete.js
+│       ├── train.js
+│       ├── train-search.js
+│       ├── train-details.js
+│       ├── live-status.js
+│       ├── stations-page.js
+│       ├── tools.js
+│       ├── food.js
+│       ├── food-page.js
+│       └── orders.js
+│
+└── README.md
+```
+
+---
+
+## 🔌 Railway API Integration
+
+RailConnect uses RapidAPI to request railway-related information.
+
+The API client includes functions for:
+
+- Station and train autocomplete.
+- Train search between stations.
+- Live train running status.
+- Train schedule and details.
+- Coach position.
+- Station information.
+- Station train board.
+- Nearby stations.
+- PNR status.
+- Fare enquiry.
+
+API responses are handled using JavaScript Fetch API.
+
+**Note:** Actual railway information depends on API availability, subscription limits and successful API responses.
+
+---
+
+## 🛒 Food Ordering
+
+The food ordering module is a frontend demonstration.
+
+It includes sample restaurant and food data, cart management, quantity updates, automatic bill calculation, demo checkout and local order history.
+
+**Note:** Real restaurant ordering, online payments and actual food delivery are not connected.
+
+---
+
+### Created for educational and learning purposes.
