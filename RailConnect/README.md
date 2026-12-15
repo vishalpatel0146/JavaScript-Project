@@ -140,4 +140,9 @@ It includes sample restaurant and food data, cart management, quantity updates, 
 
 ---
 
+## Explanation Video
+https://drive.google.com/file/d/160MusxpuUbgkZ7PlnBsDjj38GPKFga_r/view?usp=sharing
+
+---
+
 ### Created for educational and learning purposes.
