@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Add a new business card manually or via instant optical scan.">
+  <title>Add Business Card - Keepr</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+    <!-- icon -->
+  <link rel="icon" href="assets/icons/favicon.svg">
+</head>
+
+<body>
+  <div class="app-container">
+
+    <!-- Mobile Top App Bar -->
+    <header class="mobile-top-bar" aria-label="Mobile Navigation Bar">
+      <a href="index.html" class="mobile-brand">
+        <img src="assets/images/linkora-logo.svg" alt="Keepr Logo">
+      </a>
+      <a href="cards.html" class="btn btn-outline btn-sm">
+        <span>Contacts</span>
+      </a>
+    </header>
+
+    <!-- Sidebar Navigation (Desktop fixed left, Mobile fixed bottom) -->
+    <aside class="sidebar" aria-label="Main Navigation Sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/images/linkora-logo.svg" alt="Keepr Logo">
+        </a>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Application menu">
+        <span class="nav-label">Navigation</span>
+
+        <a href="index.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="7" height="9" x="3" y="3" rx="1" />
+            <rect width="7" height="5" x="14" y="3" rx="1" />
+            <rect width="7" height="9" x="14" y="12" rx="1" />
+            <rect width="7" height="5" x="3" y="16" rx="1" />
+          </svg>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="cards.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="18" x="3" y="3" rx="2" />
+            <path d="M8 12h8" />
+            <path d="M8 8h8" />
+            <path d="M8 16h5" />
+            <circle cx="16" cy="16" r="1" />
+          </svg>
+          <span>All Contacts</span>
+          <span class="nav-badge" id="cards-count"></span>
+        </a>
+
+        <a href="add-card.html" class="nav-link active" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="14" x="3" y="5" rx="2" />
+            <line x1="12" x2="12" y1="9" y2="15" />
+            <line x1="9" x2="15" y1="12" y2="12" />
+          </svg>
+          <span>Add Card</span>
+        </a>
+
+        <a href="favourite-card.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          <span>Favourite Card</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+
+      <!-- Sticky Desktop Header -->
+      <header class="top-header">
+        <div class="header-left">
+          <h1 class="header-title">Add New Business Card</h1>
+          <p class="header-subtitle">Choose between manual field entry or automatic optical card scanning.</p>
+        </div>
+        <div class="header-actions">
+          <a href="cards.html" class="btn btn-outline">
+            <img src="assets/icons/arrow-left.svg" alt="" width="18" height="18">
+            <span>Back</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="main-content">
+
+        <!-- PURE CSS TABS CONTROLS (Radio inputs must be siblings of nav-bar & tabs-body) -->
+        <input type="radio" id="tab-manual-entry" name="entry-method" class="tab-radio" checked>
+
+
+        <!-- Tabs Content Body -->
+        <div class="tabs-body">
+
+          <!-- TAB 1: MANUAL ENTRY FORM -->
+          <section id="panel-manual" class="tab-panel" aria-labelledby="manual-heading">
+            <h2 id="manual-heading" style="display: none;">Manual Contact Entry Form</h2>
+
+            <div class="form-card">
+              <form id="add-card-form" method="get">
+
+                <div class="form-grid">
+
+                  <!-- Full Name -->
+                  <div class="form-group">
+                    <label for="person-name" class="form-label">
+                      <span>Full Name</span>
+                      <span class="required-mark" title="Required">*</span>
+                      <span class="error-badge person"></span>
+                    </label>
+                    <input type="text" id="person-name" name="name" class="form-input" required>
+
+                  </div>
+
+                  <!-- Designation -->
+                  <div class="form-group">
+                    <label for="designation" class="form-label">
+                      <span>Job Title / Designation</span>
+                      <span class="required-mark" title="Required">*</span>
+                      <span class="error-badge designation"></span>
+
+                    </label>
+                    <input type="text" id="designation" name="designation" class="form-input" required>
+                  </div>
+
+                  <!-- Company -->
+                  <div class="form-group">
+                    <label for="company" class="form-label">
+                      <span>Company / Organization</span>
+                      <span class="required-mark" title="Required">*</span>
+                      <span class="error-badge company"></span>
+
+                    </label>
+                    <input type="text" id="company" name="company" class="form-input" required>
+                  </div>
+
+                  <!-- Phone Number -->
+                  <div class="form-group">
+                    <label for="phone" class="form-label">
+                      <span>Phone Number</span>
+                      <span class="required-mark" title="Required">*</span>
+                      <span class="error-badge phone"></span>
+                    </label>
+                    <input type="tel" id="phone" name="phone" class="form-input" required>
+                  </div>
+
+                  <!-- Email Address -->
+                  <div class="form-group">
+                    <label for="email" class="form-label">
+                      <span>Email Address</span>
+                      <span class="required-mark" title="Required">*</span>
+                      <span class="error-badge email"></span>
+                    </label>
+                    <input type="email" id="email" name="email" class="form-input" required>
+                  </div>
+
+                  <!-- Website -->
+                  <div class="form-group">
+                    <label for="website" class="form-label">
+                      <span>Website / Portfolio URL</span>
+                    </label>
+                    <input type="url" id="website" name="website" class="form-input">
+                  </div>
+
+
+                </div>
+
+                <!-- Form Footer Actions -->
+                <div class="form-footer-actions">
+                  <a href="cards.html" class="btn btn-outline">
+                    Cancel
+                  </a>
+
+                  <button type="submit" class="btn btn-primary">
+                    <img src="assets/icons/check.svg" alt="" width="18" height="18">
+                    <span>Submit</span>
+                  </button>
+                </div>
+              </form>
+
+            </div>
+          </section>
+
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+
+  <script src="assets/js/add-contact.js"></script>
+
+
+</body>
+</html>

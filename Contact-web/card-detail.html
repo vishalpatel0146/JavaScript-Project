@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sarah Jenkins - Digital Business Card Details and Follow-up Notes.">
+  <title>Keepr-Card Detail</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- icon -->
+  <link rel="icon" href="assets/icons/favicon.svg">
+</head>
+
+<body>
+  <div class="app-container">
+
+    <!-- Mobile Top App Bar -->
+    <header class="mobile-top-bar" aria-label="Mobile Navigation Bar">
+      <a href="index.html" class="mobile-brand">
+        <img src="assets/images/linkora-logo.svg" alt="Keepr Logo">
+      </a>
+  
+
+      <a href="#" class="btn btn-primary edit-card-link">
+        <img src="assets/icons/edit.svg" alt="" width="18" height="18">
+        <span>Edit Card</span>
+      </a>
+    </header>
+
+    <!-- Sidebar Navigation (Desktop fixed left, Mobile fixed bottom) -->
+    <aside class="sidebar" aria-label="Main Navigation Sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/images/linkora-logo.svg" alt="Keepr Logo">
+        </a>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Application menu">
+        <span class="nav-label">Navigation</span>
+
+        <a href="index.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="7" height="9" x="3" y="3" rx="1" />
+            <rect width="7" height="5" x="14" y="3" rx="1" />
+            <rect width="7" height="9" x="14" y="12" rx="1" />
+            <rect width="7" height="5" x="3" y="16" rx="1" />
+          </svg>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="cards.html" class="nav-link active" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="18" x="3" y="3" rx="2" />
+            <path d="M8 12h8" />
+            <path d="M8 8h8" />
+            <path d="M8 16h5" />
+            <circle cx="16" cy="16" r="1" />
+          </svg>
+          <span>All Contacts</span>
+          <span class="nav-badge" id="sidebar-count"></span>
+        </a>
+
+        <a href="add-card.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="14" x="3" y="5" rx="2" />
+            <line x1="12" x2="12" y1="9" y2="15" />
+            <line x1="9" x2="15" y1="12" y2="12" />
+          </svg>
+          <span>Add Card</span>
+        </a>
+
+        <a href="favourite-card.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          <span>Favourite Card</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-avatar" id="sidebar-avatar" aria-hidden="true"></div>
+
+        <div class="user-meta">
+          <span class="user-name" id="sidebar-name"></span>
+          <span class="user-role" id="sidebar-email"></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+
+          <!-- Sticky Desktop Header -->
+          <header class="top-header">
+        <div class="header-left">
+          <h1 class="header-title">Contact Overview</h1>
+          <p class="header-subtitle" id="details-subtitle"></p>
+        </div>
+        
+        <div class="header-actions">
+          <a href="cards.html" class="btn btn-outline">
+            <img src="assets/icons/arrow-left.svg" alt="" width="18" height="18">
+            <span>Back to Contacts</span>
+          </a>
+          <!-- <a href="edit-card.html" class="btn btn-primary">
+            <img src="assets/icons/edit.svg" alt="" width="18" height="18">
+            <span>Edit Card</span>
+          </a> -->
+
+          <a href="#" class="btn btn-primary edit-card-link">
+            <img src="assets/icons/edit.svg" alt="" width="18" height="18">
+            <span>Edit Card</span>
+          </a>
+        </div>
+          </header>
+
+          <!-- Main Content Container -->
+        <main class="main-content">
+
+          <!-- Back Link Navigation -->
+          <a href="cards.html" class="details-nav-back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" x2="5" y1="12" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+          <span>Back to All Contacts</span>
+          </a>
+
+          <!-- Detailed Card & Follow-up Information Layout Grid -->
+          <section class="details-layout-grid" aria-label="Contact Information and Notes">
+
+            <!-- Column 1: Profile & Contact Details -->
+            <article class="details-info-column">
+
+                   <div class="details-profile-header">
+              <div id="details-avatar" class="details-avatar-lg avatar-sarah" aria-hidden="true"></div>
+              <div class="details-meta-title">
+                <div class="details-title-row">
+                  <h1 id="details-name"></h1>
+                  <!-- <span class="badge badge-amber">★ Favorite</span> -->
+                </div>
+                <p id="details-role-company"></p>
+              </div>
+                     </div>
+
+                     <!-- Details Sections List -->
+                     <div class="details-sections-list">
+
+              <!-- Phone -->
+              <div class="details-section-block">
+                <span class="details-section-label">Mobile / Direct Phone</span>
+                <div class="details-section-value">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <a id="details-phone" href="tel:+15552345678"></a>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="details-section-block">
+                <span class="details-section-label">Email Address</span>
+                <div class="details-section-value">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <a id="details-email" href="mail"></a>
+                </div>
+              </div>
+
+              <!-- Website -->
+              <div class="details-section-block">
+                <span class="details-section-label">Company Website</span>
+                <div class="details-section-value">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                    <path d="M2 12h20" />
+                  </svg>
+                  <a id="details-website" href="https://horizoncloud.io" target="_blank" rel="noopener noreferrer"></a>
+                </div>
+              </div>
+
+                    </div>
+
+            </article>
+
+            <!-- Column 2: Notes, Follow-up & Action Controls -->
+            <article class="details-info-column">
+
+                     <div>
+              <h2 style="font-size: 1.15rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" x2="8" y1="13" y2="13" />
+                  <line x1="16" x2="8" y1="17" y2="17" />
+                </svg>
+                <span>Meeting Notes &amp; Follow-up Context</span>
+              </h2>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Keep records of discussions,
+                key priorities, and next steps.</p>
+
+              <div class="notes-box">
+                <p style="margin-bottom: 0.75rem;">Met at <strong>SaaStr Annual 2026</strong> during the Design
+                  Leadership keynote in San Francisco.</p>
+                <p style="margin-bottom: 0.75rem;">Sarah leads the design systems and cross-platform UI team for Horizon
+                  Cloud's core SaaS suite. Discussed potential enterprise design token synchronization and shared cloud
+                  APIs.</p>
+                <div
+                  style="background-color: var(--primary-light); padding: 0.75rem 1rem; border-radius: var(--radius-sm); border-left: 3px solid var(--primary); margin-top: 1rem;">
+                  <strong
+                    style="color: var(--primary); font-size: 0.85rem; display: block; margin-bottom: 0.25rem;">Upcoming
+                    Action Item:</strong>
+                  <span style="font-size: 0.875rem; color: var(--text-primary);">Send enterprise benchmark report on
+                    design token performance next Tuesday. Follow up on joint Q3 roadmap sync.</span>
+                </div>
+              </div>
+                     </div>
+
+                    <!-- Tags / Sectors -->
+                     <div class="details-section-block">
+              <span class="details-section-label">Tags &amp; Industry Categories</span>
+              <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.25rem;">
+                <span class="badge badge-blue">Cloud Infrastructure</span>
+                <span class="badge badge-indigo">Product Design</span>
+                <span class="badge badge-gray">SaaStr 2026</span>
+                <span class="badge badge-amber">High Priority</span>
+              </div>
+                     </div>
+
+                    <a href="#" class="btn btn-primary edit-card-link">
+                       <img src="assets/icons/edit.svg" alt="" width="18" height="18">
+                       <span>Edit Card</span>
+                    </a>
+
+
+            <!-- 3. Share -->
+            <a id="share-card-link"
+              href="mailto:?subject=Business%20Card%20-%20Sarah%20Jenkins&amp;body=Here%20is%20the%20digital%20business%20card%20for%20Sarah%20Jenkins%20(Horizon%20Cloud)%3A%20sarah.j%40horizoncloud.io%2C%20%2B1%20(555)%20234-5678"
+              class="btn btn-outline" title="Share contact via email">
+              <img src="assets/icons/share.svg" alt="" width="18" height="18">
+              <span>Share Card</span>
+            </a>
+
+            <!-- 5. Delete -->
+            <button type="button" id="delete-btn" class="btn btn-danger" title="Remove this contact">
+              <img src="assets/icons/trash.svg" alt="" width="18" height="18">
+              <span>Delete Card</span>
+          
+          
+            </button>
+
+            </article>
+
+          </section>
+
+        </main>
+
+    </div>
+
+   
+  </div>
+  
+  <!-- Delete Confirmation Modal -->
+
+  <div id="delete-modal-overlay" class="modal-overlay" role="dialog" aria-modal="true"
+    aria-labelledby="delete-modal-title" aria-describedby="delete-modal-desc" hidden>
+
+    <div class="modal-card">
+
+      <!-- Delete Icon -->
+      <div class="modal-icon-danger" aria-hidden="true">
+
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 6h18" />
+          <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+          <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+          <line x1="10" x2="10" y1="11" y2="17" />
+          <line x1="14" x2="14" y1="11" y2="17" />
+        </svg>
+
+      </div>
+
+      <!-- Modal Heading -->
+      <h2 id="delete-modal-title" class="modal-title">
+        Delete Business Card?
+      </h2>
+
+      <!-- Modal Message -->
+      <p id="delete-modal-desc" class="modal-message">
+        Are you sure you want to delete this contact?
+        This action cannot be undone.
+      </p>
+
+      <!-- Modal Buttons -->
+      <div class="modal-actions">
+
+        <button type="button" id="cancel-delete-btn" class="btn btn-outline">
+          Cancel
+        </button>
+
+
+        <button type="button" id="confirm-delete-btn" class="btn btn-danger-solid">
+          Delete
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="assets/js/card-detail.js"></script>
+  <script src="assets/js/delete.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" fill="none">
+  <defs>
+    <linearGradient id="bg-alex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#831843"/>
+    </linearGradient>
+    <linearGradient id="rainbow-alex" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="20" fill="url(#bg-alex)"/>
+  <rect x="1" y="1" width="598" height="358" rx="19" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <g transform="translate(48, 44)">
+    <rect width="36" height="36" rx="8" fill="url(#rainbow-alex)"/>
+    <path d="M18 10 L28 26 L8 26 Z" stroke="#ffffff" stroke-width="2" fill="none"/>
+    <text x="48" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#ffffff" letter-spacing="-0.3">PRISM<tspan font-weight="300" fill="#fbcfe8"> CREATIVE</tspan></text>
+  </g>
+  <g transform="translate(48, 150)">
+    <text x="0" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#ffffff" letter-spacing="-0.5">Alex Rivera</text>
+    <text x="0" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#f472b6" letter-spacing="0.3">Head of Talent &amp; Operations</text>
+    <g transform="translate(0, 95)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#e2e8f0">Phone: <tspan fill="#ffffff" font-weight="500">+1 (555) 612-8490</tspan></text>
+      <text x="0" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#e2e8f0">Email: <tspan fill="#ffffff" font-weight="500">arivera@prismstudio.co</tspan></text>
+      <text x="0" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#e2e8f0">Web: <tspan fill="#fbcfe8" font-weight="500">prismstudio.co</tspan></text>
+    </g>
+  </g>
+  <g transform="translate(480, 230)">
+    <rect width="72" height="72" rx="8" fill="#ffffff"/>
+    <rect x="8" y="8" width="22" height="22" fill="#4c1d95"/>
+    <rect x="12" y="12" width="14" height="14" fill="#ffffff"/>
+    <rect x="15" y="15" width="8" height="8" fill="#4c1d95"/>
+    <rect x="42" y="8" width="22" height="22" fill="#4c1d95"/>
+    <rect x="46" y="12" width="14" height="14" fill="#ffffff"/>
+    <rect x="49" y="15" width="8" height="8" fill="#4c1d95"/>
+    <rect x="8" y="42" width="22" height="22" fill="#4c1d95"/>
+    <rect x="12" y="46" width="14" height="14" fill="#ffffff"/>
+    <rect x="15" y="49" width="8" height="8" fill="#4c1d95"/>
+    <rect x="36" y="36" width="12" height="12" fill="#4c1d95"/>
+    <rect x="52" y="40" width="10" height="20" fill="#4c1d95"/>
+  </g>
+</svg>
