@@ -1,4 +1,4 @@
-# CardVault – Digital Contact Management Website
+# Keeper – Digital Contact Management Website
 
 **Your contacts, organized in one place.**
 
