@@ -174,4 +174,9 @@ A recent browser (Chrome, Edge, Firefox or Safari from 2023 onwards) is recommen
 
 ---
 
+## Explanation Video ;- 
+https://drive.google.com/file/d/19x_MXso0yzroxkaHoPTVL1tCFKGQhsv7/view?usp=sharing
+
+---
+
 **Keepr – Your contacts, organized in one place.**
