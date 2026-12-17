@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" fill="none">
+  <defs>
+    <linearGradient id="bg-priya" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="60%" stop-color="#166534"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="20" fill="url(#bg-priya)"/>
+  <rect x="1" y="1" width="598" height="358" rx="19" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <g transform="translate(48, 44)">
+    <rect width="36" height="36" rx="8" fill="#84cc16"/>
+    <circle cx="18" cy="18" r="8" fill="#14532d"/>
+    <path d="M18 12 C22 12 24 16 24 20" stroke="#bef264" stroke-width="2"/>
+    <text x="48" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#ffffff" letter-spacing="-0.3">AURA<tspan font-weight="400" fill="#d9f99d"> GREEN ENERGY</tspan></text>
+  </g>
+  <g transform="translate(48, 150)">
+    <text x="0" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#ffffff" letter-spacing="-0.5">Priya Patel</text>
+    <text x="0" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#bef264" letter-spacing="0.3">Founder &amp; Managing Director</text>
+    <g transform="translate(0, 95)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#bbf7d0">Phone: <tspan fill="#ffffff" font-weight="500">+91 98201 12345</tspan></text>
+      <text x="0" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#bbf7d0">Email: <tspan fill="#ffffff" font-weight="500">priya@auragreen.org</tspan></text>
+      <text x="0" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#bbf7d0">Web: <tspan fill="#d9f99d" font-weight="500">auragreen.org</tspan></text>
+    </g>
+  </g>
+  <g transform="translate(480, 230)">
+    <rect width="72" height="72" rx="8" fill="#ffffff"/>
+    <rect x="8" y="8" width="22" height="22" fill="#14532d"/>
+    <rect x="12" y="12" width="14" height="14" fill="#ffffff"/>
+    <rect x="15" y="15" width="8" height="8" fill="#14532d"/>
+    <rect x="42" y="8" width="22" height="22" fill="#14532d"/>
+    <rect x="46" y="12" width="14" height="14" fill="#ffffff"/>
+    <rect x="49" y="15" width="8" height="8" fill="#14532d"/>
+    <rect x="8" y="42" width="22" height="22" fill="#14532d"/>
+    <rect x="12" y="46" width="14" height="14" fill="#ffffff"/>
+    <rect x="15" y="49" width="8" height="8" fill="#14532d"/>
+    <rect x="38" y="38" width="10" height="10" fill="#14532d"/>
+    <rect x="50" y="46" width="14" height="14" fill="#14532d"/>
+  </g>
+</svg>

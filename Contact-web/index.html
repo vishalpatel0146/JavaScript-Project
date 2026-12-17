@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Keepr - Manage, organize, and view all your digital business cards in one place.">
+  <title>Keepr - Digital Business Card Management</title>
+  <link rel="icon" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+  <div class="app-container">
+
+    <header class="mobile-top-bar" aria-label="Mobile Navigation Bar">
+      <a href="index.html" class="mobile-brand">
+        <img src="assets/images/linkora-logo.svg" alt="CardVault Logo">
+      </a>
+      <a href="add-card.html" class="btn btn-primary btn-sm">
+        <img src="assets/icons/add-card.svg" alt="" width="16" height="16">
+        <span>Add</span>
+      </a>
+    </header>
+
+    <aside class="sidebar" aria-label="Main Navigation Sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/images/linkora-logo.svg" alt="CardVault Logo">
+        </a>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Application menu">
+        <span class="nav-label">Navigation</span>
+
+        <a href="index.html" class="nav-link active" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="7" height="9" x="3" y="3" rx="1" />
+            <rect width="7" height="5" x="14" y="3" rx="1" />
+            <rect width="7" height="9" x="14" y="12" rx="1" />
+            <rect width="7" height="5" x="3" y="16" rx="1" />
+          </svg>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="./pages/cards.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="18" x="3" y="3" rx="2" />
+            <path d="M8 12h8" />
+            <path d="M8 8h8" />
+            <path d="M8 16h5" />
+            <circle cx="16" cy="16" r="1" />
+          </svg>
+          <span>All Contacts</span>
+          <span class="nav-badge" id="cards-count"></span>
+        </a>
+
+        <a href="./pages/add-card.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="14" x="3" y="5" rx="2" />
+            <line x1="12" x2="12" y1="9" y2="15" />
+            <line x1="9" x2="15" y1="12" y2="12" />
+          </svg>
+          <span>Add Card</span>
+        </a>
+
+        <a href="./pages/favourite-card.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          <span>Favourite Card</span>
+        </a>
+      </nav>
+
+    </aside>
+
+    <div class="main-wrapper">
+
+      <header class="top-header">
+        <div class="header-left">
+          <h1 class="header-title">Executive Dashboard</h1>
+          <p class="header-subtitle">Welcome back! You have saved business connections.</p>
+        </div>
+        <div class="header-actions">
+          <a href="./pages/add-card.html" class="btn btn-primary">
+            <img src="assets/icons/add-card.svg" alt="" width="18" height="18">
+            <span>Add Business Card</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <section class="dashboard-welcome" aria-labelledby="welcome-heading">
+          <div class="welcome-text">
+            <span class="badge badge-blue" style="margin-bottom: 0.75rem;">Digital Rolodex v2.4</span>
+            <h1 id="welcome-heading">Modernize Your Networking</h1>
+            <p>Replace paper business cards with secure, instant digital cards. Search, organize, and follow up with
+              partners anytime, everywhere.</p>
+          </div>
+          <div class="welcome-cta">
+            <a href="./pages/add-card.html" class="btn btn-primary btn-lg my-link">
+              <img src="assets/icons/camera.svg" alt="" width="20" height="20">
+              <span>Scan or Add Card</span>
+            </a>
+          </div>
+        </section>
+
+        <section aria-labelledby="stats-heading">
+          <h2 id="stats-heading" style="display: none;">Directory Statistics</h2>
+          <div class="stats-grid">
+
+            <article class="stat-card">
+              <div class="stat-header">
+                <span class="stat-title">Total Contacts</span>
+                <div class="stat-icon-wrapper stat-icon-blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="18" x="3" y="3" rx="2" />
+                    <path d="M8 12h8" />
+                    <path d="M8 8h8" />
+                    <path d="M8 16h5" />
+                    <circle cx="16" cy="16" r="1" />
+                  </svg>
+                </div>
+              </div>
+              <div class="stat-value">20</div>
+              <div class="stat-footer">
+                <span class="stat-trend">+35%</span>
+                <span>vs previous quarter</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-header">
+                <span class="stat-title">Added This Month</span>
+                <div class="stat-icon-wrapper stat-icon-indigo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                    <line x1="16" x2="16" y1="2" y2="6" />
+                    <line x1="8" x2="8" y1="2" y2="6" />
+                    <line x1="3" x2="21" y1="10" y2="10" />
+                  </svg>
+                </div>
+              </div>
+              <div class="stat-value">5</div>
+              <div class="stat-footer">
+                <span class="stat-trend">+20%</span>
+                <span>December networking</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-header">
+                <span class="stat-title">Starred Favorites</span>
+                <div class="stat-icon-wrapper stat-icon-amber">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                  </svg>
+                </div>
+              </div>
+              <div class="stat-value">10</div>
+              <div class="stat-footer">
+                <span>Priority follow-ups</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-header">
+                <span class="stat-title">Companies</span>
+                <div class="stat-icon-wrapper stat-icon-emerald">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <rect width="16" height="20" x="4" y="2" rx="2" ry="2" />
+                    <path d="M9 22v-4h6v4" />
+                    <path d="M8 6h.01" />
+                    <path d="M16 6h.01" />
+                    <path d="M8 10h.01" />
+                    <path d="M16 10h.01" />
+                  </svg>
+                </div>
+              </div>
+              <div class="stat-value">2</div>
+              <div class="stat-footer">
+                <span>IT sectors</span>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="recent-cards-section" aria-labelledby="recent-heading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <h2 id="recent-heading" class="section-title">Recently Added</h2>
+              <span class="badge badge-blue">Latest</span>
+            </div>
+            <a href="./pages/cards.html" class="section-link">
+              <span>View All Contacts</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="cards-grid">
+          </div>
+        </section>
+
+        <section aria-labelledby="all-cards-heading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <h2 id="all-cards-heading" class="section-title">All Saved Cards</h2>
+              <span class="badge badge-gray">6 Active</span>
+            </div>
+            <a href="./pages/cards.html" class="section-link">
+              <span>View Filtered Directory</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="cards-grid">
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+
+    let contacts = JSON.parse(localStorage.getItem("contacts")) || [];
+
+    const cards_count = document.getElementById("cards-count");
+    cards_count.innerText = `${contacts.length}`;
+
+  </script>
+
+</body>
+
+</html>

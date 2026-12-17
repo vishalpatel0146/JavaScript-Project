@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" fill="none">
+  <defs>
+    <linearGradient id="bg-elena" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="50%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#3f3f46"/>
+    </linearGradient>
+    <linearGradient id="gold-elena" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="20" fill="url(#bg-elena)"/>
+  <rect x="1" y="1" width="598" height="358" rx="19" stroke="url(#gold-elena)" stroke-width="1.5" opacity="0.6"/>
+  
+  <g transform="translate(48, 44)">
+    <circle cx="18" cy="18" r="18" fill="url(#gold-elena)"/>
+    <text x="18" y="24" font-family="serif" font-size="20" font-weight="bold" fill="#18181b" text-anchor="middle">V</text>
+    <text x="48" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#f4f4f5" letter-spacing="1">VELOCE<tspan font-weight="300" fill="#fbbf24"> VENTURES</tspan></text>
+  </g>
+
+  <g transform="translate(48, 150)">
+    <text x="0" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#ffffff" letter-spacing="-0.5">Elena Rostova</text>
+    <text x="0" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#fbbf24" letter-spacing="0.3">Chief Marketing Officer</text>
+    <g transform="translate(0, 95)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#a1a1aa">Phone: <tspan fill="#f4f4f5" font-weight="500">+44 20 7946 0912</tspan></text>
+      <text x="0" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#a1a1aa">Email: <tspan fill="#f4f4f5" font-weight="500">elena@velocevc.com</tspan></text>
+      <text x="0" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#a1a1aa">Web: <tspan fill="#fde68a" font-weight="500">velocevc.com</tspan></text>
+    </g>
+  </g>
+
+  <g transform="translate(480, 230)">
+    <rect width="72" height="72" rx="8" fill="#ffffff"/>
+    <rect x="8" y="8" width="22" height="22" fill="#27272a"/>
+    <rect x="12" y="12" width="14" height="14" fill="#ffffff"/>
+    <rect x="15" y="15" width="8" height="8" fill="#27272a"/>
+    <rect x="42" y="8" width="22" height="22" fill="#27272a"/>
+    <rect x="46" y="12" width="14" height="14" fill="#ffffff"/>
+    <rect x="49" y="15" width="8" height="8" fill="#27272a"/>
+    <rect x="8" y="42" width="22" height="22" fill="#27272a"/>
+    <rect x="12" y="46" width="14" height="14" fill="#ffffff"/>
+    <rect x="15" y="49" width="8" height="8" fill="#27272a"/>
+    <circle cx="48" cy="48" r="5" fill="#27272a"/>
+    <rect x="42" y="58" width="16" height="6" fill="#27272a"/>
+  </g>
+</svg>
